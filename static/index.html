@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>Crypto Short Intelligence Scanner</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div><p class="eyebrow">BINANCE USD-M FUTURES · READ ONLY</p><h1>Short Intelligence</h1><p class="sub">Market-wide short-pressure watchlist</p></div><button id="scanBtn">Scan now ↻</button></header>
+    <section class="statusbar"><span><i id="dot"></i><b id="status">Connecting…</b></span><span id="lastScan">Waiting for first scan</span><span id="marketCount">— markets</span></section>
+    <section class="intro"><div><p class="eyebrow">LIVE RANKING</p><h2>Top 5 short-pressure candidates</h2><p>Ranked by sell-side taker flow, rising open interest, price weakness and funding context.</p></div><div class="tag">5-minute OI / taker data</div></section>
+    <section id="cards" class="cards"><div class="empty">Fetching public Binance futures data…</div></section>
+    <section class="note"><strong>How to read this:</strong> This is a heuristic research ranking, not a probability or a trading recommendation. Taker sells may be closing longs; public exchange data cannot identify individual traders or prove that new shorts opened. Missing or delayed exchange data can affect rankings.</section>
+    <footer>Data source: Binance public USD-M Futures endpoints · No API keys · No trade execution</footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body></html>
